@@ -6,3 +6,4 @@
 /file/*.synctex.gz
 /file/*.tex
 /file/*.synctex(busy)
+/tmp/*
