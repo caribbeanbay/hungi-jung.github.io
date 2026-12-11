@@ -1,4 +1,5 @@
         .pub { margin-bottom: 20px; }
+        .pub-intro { font-size: 14px; color: #555; }
         .pub-title { font-style: italic; margin-bottom: 2px; }
         .pub-title a { text-decoration: none; }
         .pub-title a:hover { text-decoration: underline; }
@@ -8,11 +9,18 @@
             color: #888;
         }
         .pub-badge {
+            display: inline-block;
             font-family: monospace;
             font-size: 11px;
+            font-style: normal;
+            white-space: nowrap;
             color: #a05c00;
             border: 1px solid #e0b060;
             padding: 1px 6px;
             margin-left: 6px;
             vertical-align: middle;
         }
+        .pub-badge-preprint { color: #485867; border-color: #b4bec8; }
+        .pub-badge-submitted { color: #24577a; border-color: #a5bfd1; }
+        .pub-status { font-size: 13px; color: #444; margin: 3px 0; }
+        .pub-note { font-size: 12px; color: #666; }
